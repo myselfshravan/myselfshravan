@@ -82,6 +82,8 @@ I ship things every single day. 300+ projects and counting, from zero-to-one con
 - [**DroneMind**](https://github.com/myselfshravan/dronemind): Turns a stock DJI Mini 3 into an AI agent. It sees through live RTMP video, detects and tracks objects with YOLO, plans with AI, and flies through DJI Virtual Stick. ([story](https://blog.shravanrevanna.me/dji-mini-3-ai-autonomous-drone))
 - [**Xiaomi Camera Robot**](https://blog.shravanrevanna.me/reverse-engineering-a-xiaomi-camera-into-a-self-tracking-robot): A sealed Xiaomi camera reverse-engineered into a self-tracking robot on stock firmware, with no flashing and no cloud. It follows a person, a named object, or any box you drag on the frame.
 - [**Wiz-Hack**](https://github.com/myselfshravan/wiz-hack): Took over Philips Wiz bulbs through their raw UDP API and turned them into a music visualizer, a DIY Ambilight (~93ms sync) and a live stock-market ticker. It earned me official Groww API access. ([story](https://blog.shravanrevanna.me/i-hacked-my-smart-lights-and-things-got-way-out-of-hand))
+- [**Lexi**](https://github.com/myselfshravan/lexi): Gave my Amazon Echo a Groq brain. A self-hosted Alexa skill that answers anything in 0.86 s and runs a whole smart home in plain English through Home Assistant. ([story](https://github.com/myselfshravan/lexi/blob/main/BLOG.md))
+- [**Mi Band Lit**](https://github.com/myselfshravan/miband-lit): Cracked my Mi Band 5's Bluetooth auth handshake. My heartbeat now streams live into my own code, pushes alerts to my wrist and drives a smart bulb from green to red. ([story](https://github.com/myselfshravan/miband-lit/blob/main/BLOG.md))
 
 ### 💻 Products
 
