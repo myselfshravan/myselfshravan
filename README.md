@@ -17,7 +17,7 @@ I ship things every single day. 300+ projects and counting, from zero-to-one con
 ### ⚡ Highlights
 
 - **[Atlas](https://atlas.shravanrevanna.me/#/universe):** every project I've ever shipped, as an explorable 3D universe. 347 projects, 1.17M lines of code and 4,979 commits from 2021 to 2026, orbiting a ray-traced black hole.
-- **sudo-trade:** six AI agents fight bull vs bear over every trade. Dropped into the March 2026 crash with a ₹10L book, they turned it into ₹23.66L in 10 days, for $0.87 a day.
+- **sudo-trade:** six AI agents fight bull vs bear over every trade. Every trade has to survive two rounds of debate and a neutral judge, on live market data, for $0.87 of AI spend in a day.
 - **Klydo, zero to one:** built to ₹15.65 Cr GMV and 87K users. My AI fraud agent, **Sherlock**, auto-decides 58% of credit orders and has blocked ₹5.20 L of fraud at 100% precision.
 - **NoteRep:** the go-to study platform for 2,000+ students, with 95K+ views and ~50K Google impressions.
 - **Latest:** pointed an AI agent at my portfolio's PostHog analytics. It found 417 real visitors across 30 timezones, unmasked 63 headless bots, and shipped 9 fixes, including one for a proxy that was hiding every visitor's real location. Write-up coming soon.
@@ -78,7 +78,7 @@ I ship things every single day. 300+ projects and counting, from zero-to-one con
 ### 🤖 Agents & Hardware Hacks
 
 - [**Atlas**](https://atlas.shravanrevanna.me/#/universe): Every project I've ever built, indexed and turned into a 3D universe. Zoom from the cosmos into galaxies of work, into star systems where each project's languages orbit as planets, down to code cities where every file is a tower. A time machine replays 2021 to now. 347 projects, 1.17M lines of code, 28K symbols, 248 endpoints.
-- [**sudo-trade**](https://blog.shravanrevanna.me/6-autonomous-ai-agents-trade-stocks-with-my-money-in-realtime): Six AI agents that argue bull vs bear before every trade, then pull the trigger. Dropped into the March 2026 crash with a ₹10L book, they turned it into ₹23.66L in 10 days. Live market data, paper fills, $0.87 a day.
+- [**sudo-trade**](https://blog.shravanrevanna.me/6-autonomous-ai-agents-trade-stocks-with-my-money-in-realtime): Six AI agents that argue bull vs bear before every trade, then pull the trigger. Every trade has to survive two rounds of debate and a neutral judge, on live market data, for $0.87 of AI spend in a day. Paper fills only.
 - [**DroneMind**](https://github.com/myselfshravan/dronemind): Turns a stock DJI Mini 3 into an AI agent. It sees through live RTMP video, detects and tracks objects with YOLO, plans with AI, and flies through DJI Virtual Stick. ([story](https://blog.shravanrevanna.me/dji-mini-3-ai-autonomous-drone))
 - [**Xiaomi Camera Robot**](https://blog.shravanrevanna.me/reverse-engineering-a-xiaomi-camera-into-a-self-tracking-robot): A sealed Xiaomi camera reverse-engineered into a self-tracking robot on stock firmware, with no flashing and no cloud. It follows a person, a named object, or any box you drag on the frame.
 - [**Wiz-Hack**](https://github.com/myselfshravan/wiz-hack): Took over Philips Wiz bulbs through their raw UDP API and turned them into a music visualizer, a DIY Ambilight (~93ms sync) and a live stock-market ticker. It earned me official Groww API access. ([story](https://blog.shravanrevanna.me/i-hacked-my-smart-lights-and-things-got-way-out-of-hand))
@@ -114,7 +114,7 @@ I ship things every single day. 300+ projects and counting, from zero-to-one con
 
 Featured posts from [blog.shravanrevanna.me](https://blog.shravanrevanna.me):
 
-- [6 AI Agents Ran a Hedge Fund for $0.87 a Day. ₹10 Lakh Became ₹23.66 Lakh in 10 Days.](https://blog.shravanrevanna.me/6-autonomous-ai-agents-trade-stocks-with-my-money-in-realtime)
+- [6 AI Agents Ran a Paper Hedge Fund for $0.87 a Day](https://blog.shravanrevanna.me/6-autonomous-ai-agents-trade-stocks-with-my-money-in-realtime)
 - [Reverse-Engineering a Xiaomi Camera Into a Self-Tracking Robot](https://blog.shravanrevanna.me/reverse-engineering-a-xiaomi-camera-into-a-self-tracking-robot)
 - [I Built a Chrome Dino Game Environment for Humans, and Agents](https://blog.shravanrevanna.me/chrome-dino-game-environment)
 - [Building an AI Pipeline That Lets a DJI Mini 3 Fly Itself](https://blog.shravanrevanna.me/dji-mini-3-ai-autonomous-drone)
